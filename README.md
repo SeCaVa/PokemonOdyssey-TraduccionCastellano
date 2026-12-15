@@ -22,15 +22,24 @@ La traducción está hecha sobre la **versión 4.1.1** del hack.
 2. Aplica el parche [`Odyssey_ES.bps`](https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/latest)
    con el [parcheador web](https://secava.github.io/secava-parcheador/), con
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o con Floating IPS (Flips).
-3. El resultado es una ROM de 32 MB con **CRC32 `F5C6F74B`**. Juega con cualquier emulador de GBA (mGBA
+3. El resultado es una ROM de 32 MB con **CRC32 `88FBA652`**. Juega con cualquier emulador de GBA (mGBA
    recomendado).
 
-Versión actual: **v0.29**. SHA-256 del parche: `bb53092db36e505d96f4fb7fa5fd436ec28326f8078539ee9fb4533b3e6d41db`.
+Versión actual: **v0.30**. SHA-256 del parche: `2ec6ed778d03031b33079b532e7a4f17035ae03f7b8f77b4c2e52cd3907c1ff5`.
 
 El parche se aplica **directamente a FireRed USA**: no hace falta parchear antes el hack en inglés, porque ya
 lo incluye.
 
 Los BPS de las publicaciones anteriores también se han actualizado a v0.16. Las notas de cada versión anterior se conservan como histórico.
+
+### Novedades de la v0.30
+- Signos de apertura en su sitio: «¡¿Qué ha sido eso?!» y «¡¿CHICOS?!» en lugar de «¿¡…?!».
+- La chica de las Bayas vuelve a decir sus dos frases («¿Eres aventurera, verdad?» y «¿Podrías recoger algunas Bayas para mí?»).
+- El teclado de palabras (Easy Chat) ordena ahora las palabras de la A a la Z en castellano, por letra inicial y dentro de cada grupo.
+- «región de Orre», «región de Hoenn»… escritas igual en todos los diálogos; «Poké Balls» en plural en los tutoriales.
+- Rótulos unificados («Parte verde», «Parte roja», «Parte azul», «Ahora mismo», «Unirse al grupo», «Menú de Misiones») y «¿Quieres desembarcar?» sin el signo cortado.
+- El profesor Oak ya no sale como «PROF. PROF. OAK» en su combate.
+- Mejor reparto de líneas en más de quinientos textos: sin nombres partidos en dos cajas ni palabras sueltas al final.
 
 ### Novedades de la v0.29
 - Los mensajes de combate de habilidades y objetos propios del hack, que salían en inglés, ahora están en castellano («¡Empuje Abisal de Minun se ha activado!», Autoestima, Toxisfera, Llamasfera, Chaleco Asalto y otros).
@@ -231,9 +240,9 @@ The translation is based on **version 4.1.1** of the hack.
 2. Apply the patch [`Odyssey_ES.bps`](https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/latest)
    with the [web patcher](https://secava.github.io/secava-parcheador/),
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Floating IPS (Flips).
-3. The result is a 32 MB ROM with **CRC32 `F5C6F74B`**. Play it on any GBA emulator (mGBA recommended).
+3. The result is a 32 MB ROM with **CRC32 `88FBA652`**. Play it on any GBA emulator (mGBA recommended).
 
-Current version: **v0.29**. Patch SHA-256: `bb53092db36e505d96f4fb7fa5fd436ec28326f8078539ee9fb4533b3e6d41db`.
+Current version: **v0.30**. Patch SHA-256: `2ec6ed778d03031b33079b532e7a4f17035ae03f7b8f77b4c2e52cd3907c1ff5`.
 
 The BPS assets on older releases have also been updated to v0.16; their original notes are retained as historical information.
 
