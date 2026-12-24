@@ -22,15 +22,23 @@ La traducción está hecha sobre la **versión 4.1.1** del hack.
 2. Aplica el parche [`Odyssey_ES.bps`](https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/latest)
    con el [parcheador web](https://secava.github.io/secava-parcheador/), con
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) o con Floating IPS (Flips).
-3. El resultado es una ROM de 32 MB con **CRC32 `88FBA652`**. Juega con cualquier emulador de GBA (mGBA
+3. El resultado es una ROM de 32 MB con **CRC32 `F8F779E5`**. Juega con cualquier emulador de GBA (mGBA
    recomendado).
 
-Versión actual: **v0.30**. SHA-256 del parche: `2ec6ed778d03031b33079b532e7a4f17035ae03f7b8f77b4c2e52cd3907c1ff5`.
+Versión actual: **v0.31**. SHA-256 del parche: `70a3eb294d2b6547f863c560f85afe35c8cd89450cd719edd0a3996a3b6a5fa0`.
 
 El parche se aplica **directamente a FireRed USA**: no hace falta parchear antes el hack en inglés, porque ya
 lo incluye.
 
 Los BPS de las publicaciones anteriores también se han actualizado a v0.16. Las notas de cada versión anterior se conservan como histórico.
+
+### Novedades de la v0.31
+- Corregidas dos naturalezas que estaban cambiadas en el resumen del Pokémon: **Audaz** (sube Ataque, baja Velocidad) y **Osada** (sube Defensa, baja Ataque). Aviso de un jugador de la v0.29.
+- Seis textos de misiones y del Laberinto tenían una línea que no se veía en el cuadro de dos líneas; reescritos para que se lean enteros.
+- Las marcas del PC y las pantallas de intercambio muestran «SALIR» y «Nv.» en lugar de «CANCEL» y «Lv.» (textos oficiales de Rojo Fuego).
+- Restos en inglés traducidos: «Cuarto Estrato», «Puntos de Vigor», «Zona de recolección», «Secundarias», «Otros», «Inútil.» y otros.
+- La categoría de Ursaluna en la Pokédex ya es «Turba», y el objeto clave se «ASIGNA» como en el juego oficial.
+- Rótulo «ENVIAR» del chat de la Sala Unión con la N limpia.
 
 ### Novedades de la v0.30
 - Signos de apertura en su sitio: «¡¿Qué ha sido eso?!» y «¡¿CHICOS?!» en lugar de «¿¡…?!».
@@ -240,9 +248,9 @@ The translation is based on **version 4.1.1** of the hack.
 2. Apply the patch [`Odyssey_ES.bps`](https://github.com/SeCaVa/PokemonOdyssey-TraduccionCastellano/releases/latest)
    with the [web patcher](https://secava.github.io/secava-parcheador/),
    [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) or Floating IPS (Flips).
-3. The result is a 32 MB ROM with **CRC32 `88FBA652`**. Play it on any GBA emulator (mGBA recommended).
+3. The result is a 32 MB ROM with **CRC32 `F8F779E5`**. Play it on any GBA emulator (mGBA recommended).
 
-Current version: **v0.30**. Patch SHA-256: `2ec6ed778d03031b33079b532e7a4f17035ae03f7b8f77b4c2e52cd3907c1ff5`.
+Current version: **v0.31**. Patch SHA-256: `70a3eb294d2b6547f863c560f85afe35c8cd89450cd719edd0a3996a3b6a5fa0`.
 
 The BPS assets on older releases have also been updated to v0.16; their original notes are retained as historical information.
 
